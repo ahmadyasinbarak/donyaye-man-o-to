@@ -1,1 +1,365 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d20">
+<title>دنیای من و تو | یاسین و خالده</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    color: #fff0f5;
+    line-height: 2.3;
+    overflow-x: hidden;
+
+    /* تصویر آپلودشده به عنوان پس‌زمینه کل سایت */
+    background:
+        linear-gradient(
+            rgba(22, 13, 34, 0.70),
+            rgba(22, 13, 34, 0.82)
+        ),
+        url("/static/love-bg.png") center center / cover fixed no-repeat;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: transparent;
+}
+
+.heart {
+    color: #ff648f;
+    font-size: 75px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.hero h1 {
+    color: #ffabc5;
+    font-size: clamp(30px, 7vw, 52px);
+    margin: 15px 0;
+    text-shadow: 0 3px 15px #000;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    text-align: center;
+}
+
+button {
+    border: none;
+    background: #e94d7c;
+    color: white;
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-size: 16px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #ff719b;
+    transform: scale(1.05);
+}
+
+section {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    background: rgba(30, 12, 32, .62);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #0005;
+    backdrop-filter: blur(5px);
+}
+
+h2 {
+    color: #ff9fbb;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.poem {
+    text-align: center;
+    color: #ffd1df;
+    font-size: 18px;
+    line-height: 2.8;
+}
+
+.letter {
+    color: #ffe0e9;
+    line-height: 2.6;
+}
+
+.signature {
+    color: #ff9fbb;
+    text-align: left;
+    font-size: 18px;
+}
+
+.final-message {
+    text-align: center;
+    color: #ffb5ca;
+    font-size: 21px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 15px;
+    color: #ffabc5;
+    background: rgba(22, 13, 34, .35);
+}
+
+footer .heart {
+    font-size: 45px;
+}
+
+@media(max-width:600px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    section {
+        width: 92%;
+        padding: 22px 17px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .poem {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+    <div class="heart">♥</div>
+
+    <h1>دنیای من و تو</h1>
+
+    <p>قصه‌ای از یاسین و خالده</p>
+
+    <p style="text-align:center;margin-top:20px">
+        بعضی آدم‌ها فقط وارد زندگی نمی‌شوند؛
+        آن‌ها در گوشه‌ای از قلب انسان خانه می‌سازند.
+    </p>
+
+    <button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+        ورود به دنیای ما ❤️
+    </button>
+
+</header>
+
+<section id="story">
+<h2>❤️ داستان یاسین و خالده</h2>
+
+<p>
+بعضی قصه‌ها از یک سلام ساده شروع می‌شوند؛
+اما هیچ‌کس نمی‌داند همان سلام روزی به خاطره‌ای
+تبدیل می‌شود که در قلب انسان ماندگار خواهد شد.
+</p>
+
+<p>
+داستان یاسین و خالده نیز قصه‌ای از احساسات،
+دلتنگی‌ها، حرف‌های ناگفته و لحظه‌هایی است که
+شاید برای دیگران ساده باشند، اما برای این دو
+معنای متفاوتی دارند.
+</p>
+
+<p>
+یاسین گاهی با خودش فکر می‌کرد چگونه ممکن است
+یک نفر با چند کلمه ساده بتواند حال و هوای یک
+روز کامل را تغییر بدهد. کافی بود نام خالده را
+ببیند تا لبخندی آرام روی لب‌هایش بنشیند.
+</p>
+
+<p>
+پیام‌های شبانه، صحبت‌های طولانی، پرسیدن از حال
+یکدیگر و شنیدن صدای هم، همه تبدیل به خاطراتی
+شده بودند که در ذهن یاسین جای مخصوصی داشتند.
+</p>
+
+<p>
+گاهی حرف‌های زیادی برای گفتن داشتند؛ گاهی هم
+فقط دل‌شان می‌خواست بدانند دیگری خوب است.
+فاصله‌ها همیشه آسان نبودند و شرایط زندگی
+همیشه مطابق آرزوهای قلب انسان پیش نمی‌رفت.
+</p>
+
+<p>
+خالده هم دنیای خودش را داشت؛ با نگرانی‌ها،
+روزهای سخت و آرزوهایی که شاید کمتر کسی از آن‌ها
+خبر داشت. یاسین آرزو می‌کرد روزی برسد که خالده
+بدون نگرانی بخندد و آرامش واقعی را تجربه کند.
+</p>
+
+<p>
+این داستان درباره احساساتی است که با کلمات
+بیان می‌شوند؛ درباره خاطراتی که فراموش نمی‌شوند
+و درباره آرزوی خوشبختی کسی که در قلب انسان
+جای خاصی دارد.
+</p>
+</section>
+
+<section>
+<h2>💌 نامه یاسین برای خالده</h2>
+
+<div class="letter">
+<p>خالده جان...</p>
+
+<p>
+نمی‌دانم چگونه تمام احساساتم را در چند خط
+جا بدهم. گاهی دلم می‌خواهد ساعت‌ها بنویسم،
+از دلتنگی‌هایم بگویم، از لحظه‌هایی که با
+یاد تو لبخند زده‌ام و از حرف‌هایی که شاید
+هیچ‌وقت فرصت بیان کردن‌شان را پیدا نکنم.
+</p>
+
+<p>
+تو در خاطرات من با یک لبخند، یک صحبت ساده
+و هزاران لحظه کوچک پیوند خورده‌ای.
+</p>
+
+<p>
+من آرزو دارم همیشه خوشحال باشی.
+دلت آرام باشد، چشم‌هایت از غم دور بمانند
+و زندگی برایت روزهای روشن‌تری بیاورد.
+</p>
+
+<p>
+اگر روزی خسته شدی، به یاد بیاور که تو
+سزاوار احترام، آرامش و خوشبختی هستی.
+هیچ‌وقت ارزش خودت را فراموش نکن.
+</p>
+
+<p>
+خالده جان، بعضی حرف‌ها را نمی‌شود گفت؛
+فقط می‌توان آن‌ها را با شعر نوشت و
+به دست زمان سپرد.
+</p>
+
+<p class="signature">
+با تمام احساس،
+<br>
+یاسین ❤️
+</p>
+</div>
+</section>
+
+<section>
+<h2>🌹 شعر اول؛ خالده</h2>
+
+<div class="poem">
+خالده، ای نام زیبای دلم<br>
+ای امید روشن فردای دلم<br>
+هر کجا باشی، دلت آرام باد<br>
+آسمان زندگی‌ات پرستاره باد<br><br>
+
+نام تو در خاطرم آهنگ عشق است<br>
+یاد تو در قلب من رنگ بهار است<br>
+گرچه دنیا گاهی سخت و بی‌قرار است<br>
+آرزوی من برایت روزگار خوش است
+</div>
+</section>
+
+<section>
+<h2>🥀 شعر دوم؛ دلتنگی</h2>
+
+<div class="poem">
+شب که می‌آید، دلم یاد تو می‌کند<br>
+خاطراتت خانه در قلبم می‌کند<br>
+گاهی از یک خاطره لبخند می‌زنم<br>
+گاهی از دلتنگی‌ات آهی می‌کشم<br><br>
+
+زندگی هر لحظه یک داستان نوشت<br>
+قلب ما هم قصه‌ای در سینه داشت<br>
+آرزو دارم همیشه شاد باشی<br>
+در تمام روزها آزاد باشی
+</div>
+</section>
+
+<section>
+<h2>🌙 شعر سوم؛ آرزوی خوشبختی</h2>
+
+<div class="poem">
+برایَت آرزو دارم بهار بی‌خزان باشد<br>
+دلت دور از غم و چشمت پر از نور جهان باشد<br><br>
+
+اگر دنیا تو را روزی به سختی امتحان کرد<br>
+امیدت زنده بماند، قلب تو مهربان باشد<br><br>
+
+بخند ای خالده، دنیا هنوز زیباست<br>
+برای قلب پاکت بهترین فرداهاست
+</div>
+</section>
+
+<section>
+<h2>✨ حرف آخر</h2>
+
+<p class="final-message">
+بعضی آدم‌ها شاید همیشه کنار ما نباشند،
+اما خاطرات‌شان در قلب ما باقی می‌ماند.
+</p>
+
+<p>
+خالده جان، امیدوارم هر جا که هستی آرامش،
+احترام و خوشبختی همراهت باشد.
+</p>
+
+<p class="final-message">
+همیشه بخند... ❤️
+</p>
+</section>
+
+<footer>
+<div class="heart">♥</div>
+<p style="text-align:center">دنیای من و تو</p>
+<p style="text-align:center">نوشته‌ای از یاسین برای خالده</p>
+<p style="text-align:center;font-size:12px">
+یک قصه، هزاران احساس...
+</p>
+</footer>
+
+</body>
+</html>
